@@ -1,6 +1,6 @@
 # Notes for the visual tracking experimental branch  
 
-We use a Javascript in browser image tracker that needs an OpenCV cascade classifier.
+We use !(js-objectdetect)[https://github.com/mtschirs/js-objectdetect] Javascript in browser image tracker that needs an OpenCV cascade classifier.
 
 ### Training a classifier for new images 
 http://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html

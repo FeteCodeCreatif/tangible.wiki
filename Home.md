@@ -21,3 +21,7 @@ http://www.embedded-vision.com/platinum-members/bdti/embedded-vision-training/do
 
 We got an prompt "Train dataset for temp stage can not be filled. Branch training terminated" but it is not an error, it is apparently a message saying that it can not improve on the training, and we should train it with less stages: 
 http://answers.opencv.org/question/58168/traincascade-train-dataset-for-temp-stage-can-not/
+
+# Converting the OpenCv training cascade file (new format) to JStracking / ObjectDetect format 
+
+https://gist.github.com/RichardsonWilliam/1596a81a254221d50c88 

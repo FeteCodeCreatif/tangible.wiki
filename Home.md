@@ -19,3 +19,5 @@ http://answers.opencv.org/question/55879/opencv-mergevec-haartraining-issues/
 
 http://www.embedded-vision.com/platinum-members/bdti/embedded-vision-training/documents/pages/OpenCVVMwareImage
 
+We got an prompt "Train dataset for temp stage can not be filled. Branch training terminated" but it is not an error, it is apparently a message saying that it can not improve on the training, and we should train it with less stages: 
+http://answers.opencv.org/question/58168/traincascade-train-dataset-for-temp-stage-can-not/

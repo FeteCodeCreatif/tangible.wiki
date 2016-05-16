@@ -5,6 +5,10 @@ We use js-objectdetect (https://github.com/mtschirs/js-objectdetect) Javascript 
 ### Training a classifier for new images 
 http://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html
 
+interesting tips in this tutorial/experience feedback : http://www.trevorsherrard.com/Haar_training.html
+in particular, they suggest to use a cloud server to train in 20 minutes instead of hours.
+also, a nice visual proof of the progression at each stage (in this case it needed 14 stages to correctly works): http://www.trevorsherrard.com/HaarEvolution.jpg
+
 The official doc: http://docs.opencv.org/2.4/doc/user_guide/ug_traincascade.html?highlight=cascade%2520classifier%2520training
 
 Another tutorial using a DigitalOcean Droplet

@@ -1,0 +1,21 @@
+# Notes for the visual tracking experimental branch  
+
+We use a Javascript in browser image tracker that needs an OpenCV cascade classifier.
+
+### Training a classifier for new images 
+http://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html
+
+The official doc: http://docs.opencv.org/2.4/doc/user_guide/ug_traincascade.html?highlight=cascade%2520classifier%2520training
+
+Another tutorial using a DigitalOcean Droplet
+http://computer-vision-talks.com/cloud-haartaining/
+
+But the merge stage tool is broken, so we use this Python script instead:
+https://github.com/wulfebw/mergevec
+http://answers.opencv.org/question/6586/up-to-date-version-of-mergeveccpp/
+
+Also, it is maybe not useful to generate "artificial data vectors" (what the perl script is doing?)
+http://answers.opencv.org/question/55879/opencv-mergevec-haartraining-issues/
+
+http://www.embedded-vision.com/platinum-members/bdti/embedded-vision-training/documents/pages/OpenCVVMwareImage
+
